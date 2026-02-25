@@ -1,0 +1,19 @@
+2026-02-24 17:58:30,950 - INFO - Placing order: BTCUSDT BUY MARKET 0.001 None
+2026-02-24 17:58:33,407 - INFO - Order Response: {}
+2026-02-24 18:02:08,442 - INFO - Placing order: BTCUSDT BUY MARKET 0.001 None
+2026-02-24 18:02:09,464 - ERROR - Binance API Error: APIError(code=-2014): API-key format invalid.
+2026-02-24 18:03:43,055 - INFO - Placing order: BTCUSDT BUY MARKET 0.001 None
+2026-02-24 18:03:44,181 - ERROR - Binance API Error: APIError(code=-2014): API-key format invalid.
+2026-02-24 18:20:24,947 - INFO - Placing order: BTCUSDT BUY MARKET 0.001 None
+2026-02-24 18:20:25,754 - ERROR - Binance API Error: APIError(code=-4164): Order's notional must be no smaller than 100 (unless you choose reduce only).
+2026-02-24 18:21:09,080 - INFO - Placing order: BTCUSDT BUY MARKET 0.002 None
+2026-02-24 18:21:10,728 - INFO - Order Response: {'orderId': 12523247189, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJf6a6442e9300e82dd29534', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.002', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1771937474044}
+2026-02-24 18:22:07,770 - INFO - Placing order: BTCUSDT SELL LIMIT 0.002 50000.0
+2026-02-24 18:22:08,577 - ERROR - Binance API Error: APIError(code=-4024): Limit price can't be lower than 59826.63.
+2026-02-24 18:22:59,671 - INFO - Placing order: BTCUSDT SELL LIMIT 0.002 61000.0
+2026-02-24 18:23:01,167 - INFO - Order Response: {'orderId': 12523289616, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ3d435c24916604c2881ff4', 'price': '61000.00', 'avgPrice': '0.00', 'origQty': '0.002', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1771937584563}
+2026-02-25 11:53:23,533 | INFO | Placing order: BTCUSDT | BUY | MARKET | 0.002 | None
+2026-02-25 11:53:24,659 | INFO | Order Response: {'orderId': 12545014534, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ1ae4f97e68f43da0ca5a10', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.002', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1772000607446}
+2026-02-25 11:55:02,448 | INFO | Placing order: BTCUSDT | SELL | LIMIT | 0.002 | 60000.0
+2026-02-25 11:55:03,677 | ERROR | Order failed: APIError(code=-4024): Limit price can't be lower than 61801.02.
+2026-02-25 11:55:03,677 | ERROR | APIError(code=-4024): Limit price can't be lower than 61801.02.
